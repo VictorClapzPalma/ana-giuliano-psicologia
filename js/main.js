@@ -55,6 +55,7 @@ const ICONS = {
   graduation: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17c0 1.7 3.1 3.5 7 3.5s7-1.8 7-3.5v-3.8l-7 3.8z"/></svg>',
   "hand-heart": '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6" r="3.2"/><path d="M3 20v-1.5C3 15.5 7 13 12 13s9 2.5 9 5.5V20z"/></svg>',
   book: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 6.5C10.4 5.3 8 4.5 5 4.5c-1 0-2 .1-3 .3v14c1-.2 2-.3 3-.3 3 0 5.4.8 7 2 1.6-1.2 4-2 7-2 1 0 2 .1 3 .3v-14c-1-.2-2-.3-3-.3-3 0-5.4.8-7 2z"/></svg>',
+  calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
   bookmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
   layers: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7l10 5 10-5z"/><path d="m2 12 10 5 10-5-2-1-8 4-8-4z" opacity=".7"/><path d="m2 17 10 5 10-5-2-1-8 4-8-4z" opacity=".5"/></svg>',

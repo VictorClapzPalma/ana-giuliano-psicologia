@@ -167,8 +167,8 @@ i[data-icon] svg { width: 100%; height: 100%; }
   background: rgba(255,255,255,.97); border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
 }
-.id-card__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid #e9eee2; margin-bottom: 10px; }
-.id-card__name { display: block; font-family: var(--font-serif); font-size: 1.1rem; font-weight: 500; color: var(--olive-deep); }
+.id-card__top { flex-wrap: wrap; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid #e9eee2; margin-bottom: 10px; }
+.id-card__name { display: block; white-space: nowrap; font-family: var(--font-serif); font-size: 1.02rem; font-weight: 500; color: var(--olive-deep); }
 .id-card__crp { font-size: .78rem; font-weight: 600; color: var(--orange); }
 .id-card__list { list-style: none; margin: 0; padding: 0; font-size: .8rem; color: var(--muted); }
 .id-card__list li { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
@@ -239,7 +239,7 @@ i[data-icon] svg { width: 100%; height: 100%; }
 }
 .badge-card__icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--olive-deep); color: #fff; font-size: 1.2rem; flex-shrink: 0; }
 .badge-card strong { display: block; font-size: .95rem; font-weight: 500; color: var(--olive-dark); }
-.badge-card span { display: block; font-size: .78rem; color: var(--muted); }
+.badge-card div span { display: block; font-size: .78rem; color: var(--muted); }
 
 .timeline { display: flex; flex-direction: column; gap: 18px; }
 .card--step { display: flex; gap: 18px; padding: 26px 26px; border: 1px solid var(--border); }
@@ -251,6 +251,22 @@ i[data-icon] svg { width: 100%; height: 100%; }
 
 .chips { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { font-size: .75rem; padding: .3em .9em; border-radius: 999px; border: 1px solid var(--border); color: var(--olive-dark); background: #fbfdf8; }
+
+/* ---------- Frases ---------- */
+.quote-card {
+  position: relative; margin: 0; padding: 34px 30px 28px;
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg);
+  display: flex; flex-direction: column; gap: 18px;
+}
+.quote-card__mark { font-family: var(--font-serif); font-size: 4rem; line-height: .6; color: var(--orange); height: 28px; }
+.quote-card blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: 1.2rem; line-height: 1.45; color: var(--olive-deep); flex: 1; }
+.quote-card figcaption { font-size: .85rem; font-weight: 500; color: var(--olive); }
+.quote-card--olive { background: var(--olive); border-color: var(--olive); }
+.quote-card--olive blockquote { color: #fff; }
+.quote-card--olive figcaption { color: #e3ecd5; }
+.quote-card--olive .quote-card__mark { color: #f0b27f; }
+.quote-card--peach { background: var(--peach-soft); border-color: #f6d3bc; }
+.quote-card--peach blockquote { color: var(--orange-dark); }
 
 /* ---------- Como funciona ---------- */
 .card--process { padding: 26px 24px 32px; border: 1px solid var(--border); }
