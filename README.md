@@ -4,11 +4,9 @@ Site institucional de **Ana Carolina Giuliano Araújo**, psicóloga clínica (CR
 
 Site estático (HTML + CSS + JavaScript puro), sem build. Basta abrir `index.html` no navegador ou publicar com o GitHub Pages.
 
-## O que falta preencher
+## Onde editar os contatos
 
-1. **WhatsApp** — em `js/main.js`, no topo, preencha `whatsapp: "55DDDNUMERO"` (só números). Todos os botões de agendamento usam esse número.
-2. **Instagram** — no mesmo arquivo, confirme o usuário em `instagram:` (sem o @).
-3. **Foto da Ana** — salve a foto como `assets/img/foto-ana.jpg` (retrato vertical, de preferência 680×860 px ou maior). Enquanto o arquivo não existir, aparece o logo sobre fundo laranja.
+Em `js/main.js`, no topo (`CONFIG`): número do WhatsApp (`whatsapp`, só números com DDI) e usuário do Instagram (`instagram`, sem o @). A foto do topo é `assets/img/foto-ana.jpg`.
 
 ## Estrutura
 

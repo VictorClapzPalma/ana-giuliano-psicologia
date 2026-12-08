@@ -3,12 +3,10 @@
    ========================================================== */
 const CONFIG = {
   // Número do WhatsApp com DDI + DDD, só números. Ex.: "5511999999999"
-  // ⚠️ PREENCHER: enquanto estiver vazio, os botões levam ao WhatsApp sem número.
-  whatsapp: "",
+  whatsapp: "5511972802575",
   whatsappMensagem: "Olá, Ana! Vim pelo seu site e gostaria de saber mais sobre o atendimento.",
   // Usuário do Instagram sem o @
-  // ⚠️ CONFIRMAR: o usuário abaixo veio da referência e pode não ser o oficial.
-  instagram: "ana.psicologia",
+  instagram: "psi.anagiuliano",
 };
 
 /* ---------- Links de WhatsApp e Instagram ---------- */
